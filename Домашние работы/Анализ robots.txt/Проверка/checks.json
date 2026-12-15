@@ -1,0 +1,128 @@
+{
+  "maps": [
+    [
+      "http://priut-sun.ru/sitemap.xml",
+      200,
+      "http://priut-sun.ru/sitemap.xml",
+      "urlset",
+      9,
+      9,
+      0,
+      0
+    ],
+    [
+      "http://priut-sun.ru/sitemap-store.xml",
+      200,
+      "http://priut-sun.ru/sitemap-store.xml",
+      "urlset",
+      46,
+      46,
+      0,
+      0
+    ],
+    [
+      "http://priut-sun.ru/sitemap-feeds.xml",
+      404,
+      "http://priut-sun.ru/sitemap-feeds.xml"
+    ],
+    [
+      "https://priut-sun.ru/sitemap.xml",
+      200,
+      "https://priut-sun.ru/sitemap.xml",
+      "urlset",
+      9,
+      9,
+      0,
+      0
+    ],
+    [
+      "https://priut-sun.ru/sitemap-store.xml",
+      200,
+      "https://priut-sun.ru/sitemap-store.xml",
+      "urlset",
+      46,
+      46,
+      0,
+      0
+    ],
+    [
+      "https://priut-sun.ru/sitemap-feeds.xml",
+      404,
+      "https://priut-sun.ru/sitemap-feeds.xml"
+    ]
+  ],
+  "checks": [
+    [
+      "/",
+      200,
+      "https://priut-sun.ru/",
+      null,
+      "Приют Солнцево",
+      "<link rel=\"canonical\" href=\"http://priut-sun.ru\">",
+      true
+    ],
+    [
+      "/all_dogs",
+      200,
+      "https://priut-sun.ru/all_dogs",
+      null,
+      "Питомцы",
+      "<link rel=\"canonical\" href=\"http://priut-sun.ru/all_dogs\">",
+      true
+    ],
+    [
+      "/tproduct/1-639552146111-batler",
+      200,
+      "https://priut-sun.ru/tproduct/1-639552146111-batler",
+      null,
+      "Батлер",
+      "<link rel=\"canonical\" href=\"http://priut-sun.ru/tproduct/1-639552146111-batler\" />",
+      true
+    ],
+    [
+      "/address",
+      200,
+      "https://priut-sun.ru/address",
+      "/address",
+      "footer",
+      "<link rel=\"canonical\" href=\"http://priut-sun.ru/address\">",
+      false
+    ],
+    [
+      "/header",
+      200,
+      "https://priut-sun.ru/header",
+      "/header",
+      "Header",
+      "<link rel=\"canonical\" href=\"http://priut-sun.ru/header\">",
+      true
+    ],
+    [
+      "/help",
+      200,
+      "https://priut-sun.ru/help",
+      null,
+      "Как помочь",
+      "<link rel=\"canonical\" href=\"http://priut-sun.ru/help\">",
+      true
+    ],
+    [
+      "/rules",
+      200,
+      "https://priut-sun.ru/rules",
+      null,
+      "Правила посещения",
+      "<link rel=\"canonical\" href=\"http://priut-sun.ru/rules\">",
+      true
+    ],
+    [
+      "/kak_zabrat",
+      200,
+      "https://priut-sun.ru/kak_zabrat",
+      null,
+      "Как забрать",
+      "<link rel=\"canonical\" href=\"http://priut-sun.ru/kak_zabrat\">",
+      true
+    ]
+  ]
+}

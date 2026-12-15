@@ -1,0 +1,10 @@
+{
+  "name": "pr-03-images",
+  "private": true,
+  "scripts": {
+    "optimize": "node optimize.cjs"
+  },
+  "dependencies": {
+    "sharp": "0.35.6"
+  }
+}

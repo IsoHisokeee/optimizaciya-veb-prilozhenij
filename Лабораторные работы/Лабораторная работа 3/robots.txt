@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://isohisokeee.github.io/zhilkomservis/sitemap.xml
