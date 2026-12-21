@@ -1,0 +1,8 @@
+2026-12-20T13:42:39+03:00
+https://isohisokeee.github.io/zhilkomservis/
+sitemap.xml HTTP 200
+XSD 0.9 VALID
+Unique URLs: 9
+Project robots.txt HTTP 200, Sitemap URL matches
+Domain root /robots.txt HTTP 404
+Metrika 114790564: 11 pages with exactly one script and fallback pixel

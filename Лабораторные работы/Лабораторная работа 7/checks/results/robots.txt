@@ -1,0 +1,5 @@
+# ZhilKomServis: keep pages crawlable so robots can read noindex.
+User-agent: *
+Allow: /zhilkomservis/
+
+Sitemap: https://isohisokeee.github.io/zhilkomservis/sitemap.xml

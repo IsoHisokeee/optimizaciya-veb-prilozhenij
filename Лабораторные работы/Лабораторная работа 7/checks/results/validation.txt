@@ -1,0 +1,20 @@
+2026-12-21T00:59:28+03:00
+OK https://isohisokeee.github.io/robots.txt
+OK https://isohisokeee.github.io/zhilkomservis/robots.txt
+OK https://isohisokeee.github.io/zhilkomservis/sitemap.xml
+Sitemap XSD 0.9 VALID, 9 unique URLs
+OK https://isohisokeee.github.io/zhilkomservis/
+OK https://isohisokeee.github.io/zhilkomservis/houses.html
+OK https://isohisokeee.github.io/zhilkomservis/tariffs.html
+OK https://isohisokeee.github.io/zhilkomservis/kak-podat-zayavku-v-uk.html
+OK https://isohisokeee.github.io/zhilkomservis/repairs.html
+OK https://isohisokeee.github.io/zhilkomservis/requests.html
+OK https://isohisokeee.github.io/zhilkomservis/about.html
+OK https://isohisokeee.github.io/zhilkomservis/reviews.html
+OK https://isohisokeee.github.io/zhilkomservis/contacts.html
+Image OK https://isohisokeee.github.io/zhilkomservis/images/office.svg
+Image OK https://isohisokeee.github.io/zhilkomservis/images/og-home.jpg
+https://isohisokeee.github.io/zhilkomservis/ title=51 description=127 H1/H2/H3=[1, 7, 10] WebSite OK
+https://isohisokeee.github.io/zhilkomservis/about.html title=42 description=140 H1/H2/H3=[1, 4, 4] BreadcrumbList OK
+https://isohisokeee.github.io/zhilkomservis/contacts.html title=55 description=148 H1/H2/H3=[1, 1, 4] BreadcrumbList OK
+PASS

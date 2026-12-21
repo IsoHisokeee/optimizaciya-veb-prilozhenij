@@ -1,0 +1,11 @@
+about.html js config OK
+auth.html js config OK
+contacts.html js config view_contacts OK
+houses.html js config OK
+index.html js config OK
+kak-podat-zayavku-v-uk.html js config OK
+profile.html js config OK
+repairs.html js config OK
+requests.html js config OK
+reviews.html js config OK
+tariffs.html js config OK

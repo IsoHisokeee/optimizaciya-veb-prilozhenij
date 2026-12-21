@@ -1,0 +1,26 @@
+#newsletter { scroll-margin-top: 68px; background: #edf5f8; }
+#newsletter [hidden] { display: none; }
+.letter-box { display: grid; grid-template-columns: 4fr 5fr; background: white; border-radius: 18px; overflow: hidden; box-shadow: 0 5px 20px #10384e12; }
+.letter-info, .letter-controls { padding: clamp(20px, 3.2vw, 40px); min-width: 0; }
+.letter-info { background: #123b50; color: white; }
+.letter-label { color: #ffc078; font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: 1.4px; }
+.letter-info h2 { font-size: clamp(26px,3vw,34px); line-height: 1.13; margin: 14px 0 18px; color: white; }
+.letter-note { margin-top: 24px; padding-top: 16px; border-top: 1px solid #547283; color: #d7ecf6; font-size: 14px; }
+.letter-controls { align-self: center; line-height: 1.4; }
+.letter-controls label[for] { display: block; font-size: 15px; font-weight: 600; margin-bottom: 5px; }
+.letter-controls input:not([type=checkbox]) { width: 100%; padding: 11px 12px; min-height: 48px; font: inherit; font-size: 16px; border: 1px solid #758995; border-radius: 8px; margin-bottom: 16px; }
+.letter-check { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; margin-bottom: 11px; font-size: 15px; }
+.letter-check input { flex: 0 0 19px; height: 19px; margin-top: 2px; accent-color: #18617c; }
+.letter-controls a, .letter-controls summary, #letter-stop { color: #125976; cursor: pointer; text-decoration: underline; font-size: 15px; }
+.letter-controls details p { margin-top: 10px; font-size: 14px; }
+.letter-controls .btn { display: block; min-height: 48px; width: 100%; margin-top: 18px; background: #196783; color: white; }
+.letter-controls .btn:hover { background: #104863; }
+.letter-controls .btn:disabled { background: #586d78; cursor: not-allowed; transform: none; }
+.letter-controls a, #letter-stop { display: block; margin-top: 14px; padding: 7px 0; border: none; background: transparent; }
+.letter-controls :focus-visible { outline: 3px solid #bd6400; outline-offset: 3px; }
+#letter-result:not(:empty) { font-size: 17px; margin-top: 8px; }
+@media (max-width: 720px) {
+    .letter-box { grid-template-columns: 100%; }
+    .letter-info h2 { margin: 9px 0; }
+    .letter-note { margin-top: 12px; padding-top: 10px; }
+}
